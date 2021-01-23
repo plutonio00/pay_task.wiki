@@ -44,7 +44,7 @@
 
 **Стек**: docker, PHP7.4, Yii2, MySQL, nginx, jQuery, HTML, CSS, Bootstrap.
 
-**Страницы проекта**: информация по страницам проекта находится в этом разделе
+**Страницы проекта**: информация по страницам проекта находится в этом разделе https://github.com/plutonio00/pay_task/wiki/Project-pages
 
 ## Особенности реализации.
 ### Frontend
